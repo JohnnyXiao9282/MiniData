@@ -4,21 +4,22 @@ import numpy as np
 class Sample:
   """One data item: an image (or path to it) with an optional label."""
 
-  def __init__(self, sample_id, path=None, data=None, label=None, metadata=None):
-    # TODO: store sample_id, path, data (np.ndarray or None), label, metadata (default {})
-    pass
-
+  def __init__(self, sample_id, path = None, data = None, label = None, metadata = None):
+    self.sample_id = sample_id
+    self.path = path
+    self.data = data
+    self.label = label
+    self.metadata = metadata if metadata is not None else {}
+    
+    
   def is_labeled(self):
-    # TODO: return True if label is not None
-    pass
+    return self.label is not None
 
   def set_label(self, label):
-    # TODO: assign the label
-    pass
+    self.label = label
 
   def clear_label(self):
-    # TODO: reset the label to None
-    pass
+    self.lalel = None
 
 
 class Dataset:
