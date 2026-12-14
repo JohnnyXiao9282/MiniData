@@ -3,9 +3,11 @@
 A lightweight framework for manual labeling, model-assisted labeling and active learning.
 
 ## Goal
+
 Understand how training datasets are created, validated and improved while minimizing human annotation effort.
 
 ## Layout
+
 - `data/` — samples, datasets, loading, validation
 - `annotation/` — labels, annotator, storage
 - `preprocessing/` — transforms, normalization, augmentation
@@ -15,6 +17,7 @@ Understand how training datasets are created, validated and improved while minim
 - `examples/`, `tests/`
 
 ## Roadmap
+
 1. Dataset management
 2. Manual labeling
 3. Preprocessing
@@ -24,4 +27,5 @@ Understand how training datasets are created, validated and improved while minim
 7. Evaluation (random vs. model-assisted vs. active learning)
 
 ## Conventions
+
 Two-space indentation. Run tests with `pytest`.
